@@ -20,7 +20,6 @@ a) **Curso:** Se refiere a los REA, es decir, es la representación del concepto
 b) **Instituto:** Esta hace referencia al Institución (organismo público o privado) destinado a la enseñanza o investigación especializada, el mismo que realiza la oferta del recurso.
 
 c) **Instructor:** es la persona que tiene por oficio enseñar una: técnica, metodología, actividad o curso.
-¨
 
 [^12]: [https://www.w3.org/2007/09/OWL-Overview-es.html](https://www.w3.org/2007/09/OWL-Overview-es.html)
 [^13]: [https://protege.stanford.edu/](https://protege.stanford.edu/)
