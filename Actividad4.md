@@ -1,6 +1,6 @@
 3.1. **_Construcción de ontologías_**
 
-Uno de los objetivos de este Trabajo de Titulación (TT) fue la construcción de las representaciones formales: DigComp y otra para REA; estas representaciones definen: conceptos comunes, relaciones y datos. Para la construcción se utilizó el lenguaje OWL [^12] y la herramienta Protégé [^13], además de los plugin: VOWL [^14] y OntoGraf [^15] para su visualización.
+Uno de los objetivos de este Trabajo de Titulación (TT) fue la construcción de las representaciones formales: DigComp y otra para REA; estas representaciones definen: conceptos comunes, relaciones y datos. Para la construcción se utilizó el lenguaje OWL[^12] y la herramienta Protégé[^13], además de los plugin: VOWL[^14] y OntoGraf[^15] para su visualización.
 Las ontologías creadas son el resultado de aplicar lo mencionado en la sección 1.8.3 acerca de la 1.8.3 Identificación de recursos.
 
 3.1.1. **_Ontología del REA_**
